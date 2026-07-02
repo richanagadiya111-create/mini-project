@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gamer Tag Bio Link</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#121212;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    background:#1f1f1f;
+    color:white;
+    width:100%;
+    max-width:400px;
+    text-align:center;
+    padding:25px;
+    border-radius:12px;
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+h2{
+    margin-bottom:8px;
+}
+
+p{
+    margin-bottom:20px;
+    color:#cccccc;
+}
+
+.links{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.links a{
+    text-decoration:none;
+    background:#4CAF50;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.links a:hover{
+    background:#388E3C;
+}
+
+@media (min-width:768px){
+    .container{
+        max-width:700px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        text-align:left;
+    }
+
+    .profile{
+        display:flex;
+        align-items:center;
+        gap:20px;
+    }
+
+    .links{
+        width:220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="profile">
+        <img src="https://via.placeholder.com/120" class="avatar" alt="Avatar">
+
+        <div>
+            <h2>ShadowHunter</h2>
+            <p>Pro Gamer</p>
+        </div>
+    </div>
+
+    <div class="links">
+        <a href="https://www.twitch.tv/" target="_blank">Twitch</a>
+        <a href="https://discord.com/" target="_blank">Discord</a>
+        <a href="https://store.steampowered.com/" target="_blank">Steam</a>
+    </div>
+
+</div>
+
+</body>
+</html>

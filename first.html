@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Music Links Form</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:20px;
+        }
+
+        input{
+            display:block;
+            width:300px;
+            padding:8px;
+            margin-bottom:10px;
+        }
+
+        button{
+            padding:8px 15px;
+        }
+
+        .card{
+            border:1px solid black;
+            padding:10px;
+            margin-top:15px;
+            width:300px;
+        }
+    </style>
+</head>
+<body>
+
+<form id="musicLinksForm">
+    <input type="url" id="spotify" placeholder="Spotify URL">
+    <input type="url" id="youtube" placeholder="YouTube Music URL">
+    <input type="url" id="apple" placeholder="Apple Music URL">
+    <button type="submit">Submit</button>
+</form>
+
+<div id="preview"></div>
+
+<script>
+document.getElementById("musicLinksForm").onsubmit=function(e)
+{
+    e.preventDefault();
+
+    document.getElementById("preview").innerHTML=
+    "<div class='card'>"+
+    "<p>Spotify: "+document.getElementById("spotify").value+"</p>"+
+    "<p>YouTube Music: "+document.getElementById("youtube").value+"</p>"+
+    "<p>Apple Music: "+document.getElementById("apple").value+"</p>"+
+    "</div>";
+}
+</script>
+
+</body>
+</html>

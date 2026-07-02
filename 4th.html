@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Link Preview</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#eef2f7;
+    padding:30px;
+}
+
+form{
+    max-width:450px;
+    margin:0 auto;
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+    outline:none;
+    transition:0.3s;
+    box-sizing:border-box;
+}
+
+input:focus{
+    border-color:#0077ff;
+    box-shadow:0 0 6px rgba(0,119,255,0.3);
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0077ff;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#005fd1;
+}
+
+#cards{
+    max-width:450px;
+    margin:25px auto;
+}
+
+.card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:12px;
+    color:#fff;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.info{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.info img{
+    width:45px;
+    height:45px;
+    background:#fff;
+    border-radius:50%;
+    padding:5px;
+}
+
+.info div{
+    font-size:16px;
+    font-weight:bold;
+}
+
+.card a{
+    text-decoration:none;
+    background:#fff;
+    color:#000;
+    padding:8px 16px;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+.instagram{
+    background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);
+}
+
+.linkedin{
+    background:#0077B5;
+    border-left:8px solid #004b73;
+}
+
+.twitter{
+    background:#1DA1F2;
+    border-left:8px solid #0b79c1;
+}
+</style>
+</head>
+
+<body>
+
+<form id="form">
+<h2>Social Links</h2>
+
+<input type="url" id="instagram" placeholder="Instagram URL">
+<input type="url" id="linkedin" placeholder="LinkedIn URL">
+<input type="url" id="twitter" placeholder="Twitter URL">
+
+<button type="submit">Show Preview</button>
+</form>
+
+<div id="cards"></div>
+
+<script>
+const platforms=[
+{
+id:"instagram",
+logo:"https://cdn-icons-png.flaticon.com/512/2111/2111463.png",
+class:"instagram"
+},
+{
+id:"linkedin",
+logo:"https://cdn-icons-png.flaticon.com/512/174/174857.png",
+class:"linkedin"
+},
+{
+id:"twitter",
+logo:"https://cdn-icons-png.flaticon.com/512/733/733579.png",
+class:"twitter"
+}
+];
+
+document.getElementById("form").onsubmit=function(e){
+e.preventDefault();
+
+document.getElementById("cards").innerHTML="";
+
+platforms.forEach(function(p){
+
+let url=document.getElementById(p.id).value;
+
+if(url!=""){
+
+let username=url.split("/").filter(x=>x).pop();
+
+document.getElementById("cards").innerHTML+=`
+<div class="card ${p.class}">
+<div class="info">
+<img src="${p.logo}">
+<div>${username}</div>
+</div>
+<a href="${url}" target="_blank">Visit</a>
+</div>
+`;
+
+}
+
+});
+
+}
+</script>
+
+</body>
+</html>

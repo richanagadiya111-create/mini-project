@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Links Form</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.form-box{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    width:320px;
+}
+
+.input-box{
+    position:relative;
+    margin-bottom:15px;
+}
+
+.input-box img{
+    position:absolute;
+    left:10px;
+    top:50%;
+    transform:translateY(-50%);
+    width:20px;
+    height:20px;
+}
+
+.input-box input{
+    width:100%;
+    padding:10px 10px 10px 40px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:15px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+
+<div class="form-box">
+    <form>
+
+        <div class="input-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+            <input type="text" placeholder="Instagram Profile">
+        </div>
+
+        <div class="input-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png">
+            <input type="text" placeholder="LinkedIn Profile">
+        </div>
+
+        <div class="input-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png">
+            <input type="text" placeholder="Twitter Profile">
+        </div>
+
+        <button type="submit">Add Links</button>
+
+    </form>
+</div>
+
+</body>
+</html>
